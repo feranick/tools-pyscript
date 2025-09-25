@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" href="icon.png">
+    <link rel="apple-touch-icon" href="icon180.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+    <title>Multi2SingleLine</title>
+  </head>
+  <body>
+  <b>Multi2SingleLine</b>
+  <br><br>
+
+  <form name = "Multi2SingleLine" id="Multi2SingleLine">
+    <div>
+        <textarea 
+        id="multiLineText"
+        name="multiLineText"
+        placeholder="Start typing or paste your text here..."
+        rows="20"
+        cols="100">
+        </textarea>
+    </div>
+    <br>
+  </form>
+
+<div name="convert" id="convert"><br><button name="button" id="button" py-click="convertSingleLine" class="button">Convert to single line</button></div>
+<br><br><div id="download-area"></div>
+
+<div id="out"><br><text_area id="output"><br></text_area></div>
+<div id="out2"><br><text_area id="output2"><br></text_area></div>
+
+  <script type="py" src="./main.py" config="./pyscript.toml"></script>
+  </body>
+</html>
